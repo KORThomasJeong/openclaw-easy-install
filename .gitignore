@@ -1,0 +1,18 @@
+# 환경 변수 (실제 토큰/시크릿 포함)
+.env
+
+# Claude Code 설정
+.claude/
+
+# 로그 파일
+*.log
+
+# 백업 디렉토리
+openclaw-backups/
+
+# macOS
+.DS_Store
+
+# 임시 파일
+*.tmp
+*.bak
